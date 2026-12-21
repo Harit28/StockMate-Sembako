@@ -1,6 +1,14 @@
-# StockMate Sembako
+# 📦 StockMate Sembako
 
-**Perancangan Aplikasi Mobile untuk Pengelolaan Stok dan Transaksi Penjualan Toko Sembako**
+\<h3 align="center">Smart Inventory & Sales Management Application\</h3>
+
+\<p align="center">   Aplikasi Android untuk membantu pengelolaan persediaan barang, pencatatan barang masuk, transaksi penjualan, dan laporan toko sembako. \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Platform-Android-green?logo=android](https://img.shields.io/badge/Platform-Android-green?logo=android)" />   \<img src="[https://img.shields.io/badge/Language-Kotlin-purple?logo=kotlin](https://img.shields.io/badge/Language-Kotlin-purple?logo=kotlin)" />   \<img src="[https://img.shields.io/badge/UI-Jetpack%20Compose-blue](https://img.shields.io/badge/UI-Jetpack%20Compose-blue)" />   \<img src="[https://img.shields.io/badge/Database-Room-orange](https://img.shields.io/badge/Database-Room-orange)" />   \<img src="[https://img.shields.io/badge/Project-UAS%20Pemrograman%20Bergerak-success](https://img.shields.io/badge/Project-UAS%20Pemrograman%20Bergerak-success)" /> \</p>
+
+---
+
+
 
 ## Deskripsi Proyek
 
