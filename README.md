@@ -1,38 +1,82 @@
 # 📦 StockMate Sembako
 
-\<h3 align="center">Smart Inventory & Sales Management Application\</h3>
+## Smart Inventory & Sales Management Application
 
-\<p align="center">   Aplikasi Android untuk membantu pengelolaan persediaan barang, pencatatan barang masuk, transaksi penjualan, dan laporan toko sembako. \</p>
+Aplikasi Android untuk membantu pengelolaan persediaan barang, pencatatan barang masuk, transaksi penjualan, dan laporan toko sembako.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Platform-Android-green?logo=android](https://img.shields.io/badge/Platform-Android-green?logo=android)" />   \<img src="[https://img.shields.io/badge/Language-Kotlin-purple?logo=kotlin](https://img.shields.io/badge/Language-Kotlin-purple?logo=kotlin)" />   \<img src="[https://img.shields.io/badge/UI-Jetpack%20Compose-blue](https://img.shields.io/badge/UI-Jetpack%20Compose-blue)" />   \<img src="[https://img.shields.io/badge/Database-Room-orange](https://img.shields.io/badge/Database-Room-orange)" />   \<img src="[https://img.shields.io/badge/Project-UAS%20Pemrograman%20Bergerak-success](https://img.shields.io/badge/Project-UAS%20Pemrograman%20Bergerak-success)" /> \</p>
+![Platform](https://img.shields.io/badge/Platform-Android-green?logo=android)
+![Language](https://img.shields.io/badge/Language-Kotlin-purple?logo=kotlin)
+![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-blue)
+![Database](https://img.shields.io/badge/Database-Room-orange)
+![Project](https://img.shields.io/badge/Project-UAS%20Pemrograman%20Bergerak-success)
 
 ---
 
 
+##  Project Overview
 
-## Deskripsi Proyek
+**StockMate Sembako** adalah aplikasi manajemen persediaan dan transaksi penjualan berbasis Android yang dikembangkan untuk membantu pemilik toko sembako mengelola kegiatan operasional toko secara lebih praktis, terstruktur, dan efisien.
 
-StockMate Sembako merupakan rancangan aplikasi mobile berbasis Android yang ditujukan untuk membantu pemilik toko sembako dalam mengelola persediaan barang, mencatat barang masuk, melakukan pencatatan transaksi penjualan, dan melihat laporan penjualan.
+Aplikasi ini dikembangkan berdasarkan permasalahan pengelolaan stok barang secara manual, seperti kesulitan memantau persediaan dan kemungkinan terlupanya barang yang hampir habis.
 
-Proyek ini dikembangkan sebagai tugas mata kuliah Pemrograman Bergerak. Pada tahap UTS, fokus pengembangan berada pada analisis kebutuhan, perancangan UI/UX, struktur navigasi, manajemen data, dan prototype menggunakan Figma. Implementasi aplikasi direncanakan pada tahap UAS.
+Pengembangan StockMate Sembako dilakukan melalui dua tahap, yaitu perancangan UI/UX pada UTS menggunakan Figma dan implementasi aplikasi Android pada UAS menggunakan Kotlin, Jetpack Compose, dan Room Database.
 
-## Tujuan
 
-- Mempermudah pengelolaan data barang.
-- Membantu pencatatan barang masuk.
-- Membantu pencatatan transaksi penjualan.
-- Menampilkan informasi stok barang.
-- Menyediakan rancangan laporan penjualan harian dan bulanan.
+## 🎯 Problem & Solution
 
-## Fitur Utama
+### Permasalahan
 
-1. **Dashboard** — Menampilkan ringkasan informasi toko.
-2. **Data Barang** — Mengelola informasi barang dan persediaan.
-3. **Barang Masuk** — Mencatat penambahan stok barang.
-4. **Penjualan** — Merancang pencatatan transaksi dan perhitungan total pembayaran.
-5. **Laporan Penjualan** — Menampilkan rancangan ringkasan penjualan harian dan bulanan.
+Pengelolaan toko sembako secara manual memiliki beberapa kendala, antara lain:
 
-## Preview UI/UX
+- Data barang dan persediaan belum dikelola melalui sistem digital.
+- Pemilik toko harus memeriksa stok secara langsung.
+- Barang yang hampir habis berisiko terlupakan.
+- Pencatatan barang masuk dan penjualan belum terintegrasi.
+- Rekapitulasi penjualan membutuhkan pencatatan tersendiri.
+
+### Solusi
+
+StockMate Sembako dikembangkan sebagai aplikasi Android yang menyediakan pengelolaan data barang, pencatatan barang masuk, transaksi penjualan, pembaruan stok otomatis, serta laporan penjualan harian dan bulanan.
+
+Dengan adanya aplikasi ini, pengelolaan persediaan dan aktivitas penjualan toko dapat dilakukan secara lebih terstruktur dalam satu sistem.
+
+
+
+## ✨ Key Features
+
+### 1. Dashboard
+Menampilkan ringkasan informasi persediaan barang dan aktivitas toko.
+
+### 2. Manajemen Barang
+Mengelola data barang, termasuk menambah, melihat, mengubah, dan menghapus barang.
+
+### 3. Barang Masuk
+Mencatat penambahan stok barang serta menyimpan riwayat barang masuk.
+
+### 4. Transaksi Penjualan
+Mencatat transaksi penjualan barang dan menghitung total harga secara otomatis.
+
+### 5. Pembaruan Stok Otomatis
+Mengurangi jumlah stok barang berdasarkan transaksi penjualan yang berhasil disimpan.
+
+### 6. Riwayat Penjualan
+Menampilkan catatan transaksi penjualan yang telah dilakukan.
+
+### 7. Laporan Penjualan
+Menyediakan rekapitulasi penjualan berdasarkan periode harian dan bulanan.
+
+
+## 📱 Application Preview
+
+### Implementasi Aplikasi Android — UAS
+
+Berikut merupakan tampilan aplikasi StockMate Sembako yang telah diimplementasikan menggunakan Kotlin dan Jetpack Compose.
+
+<!-- Screenshot implementasi aplikasi akan ditambahkan di sini -->
+
+### UI/UX Design — UTS
+
+Sebelum tahap implementasi, rancangan antarmuka StockMate Sembako dibuat menggunakan Figma.
 
 ### 1. Dashboard
 ![Dashboard](dashboard.PNG)
@@ -49,25 +93,72 @@ Proyek ini dikembangkan sebagai tugas mata kuliah Pemrograman Bergerak. Pada tah
 ### 5. Laporan Penjualan
 ![Laporan Penjualan](laporan%20penjualan.PNG)
 
-## Prototype Figma
+## 🛠️ Technology Stack
 
-Prototype dapat dicoba melalui tautan berikut:
+Teknologi dan tools yang digunakan dalam pengembangan StockMate Sembako:
 
-[**Buka Prototype StockMate Sembako**](https://www.figma.com/proto/NZNqmCpf8fAB5ks0IsIICN/UI--UX-StockMate-Sembako?node-id=10-68&t=VTYWiH25QPLUYJjB-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=10%3A68)
+| Teknologi | Penggunaan |
+|---|---|
+| Kotlin | Bahasa pemrograman utama aplikasi Android |
+| Jetpack Compose | Membangun antarmuka pengguna (UI) |
+| Room Database | Mengelola dan menyimpan data secara lokal |
+| Android Studio | IDE untuk pengembangan aplikasi |
+| Gradle | Mengelola konfigurasi dan proses build aplikasi |
+| GitHub | Version control dan dokumentasi proyek |
+| Figma | Perancangan UI/UX pada tahap UTS |
 
-## Dokumentasi
+### Arsitektur dan Penyimpanan Data
 
-Laporan lengkap UTS dapat dilihat melalui:
+StockMate Sembako menggunakan Room Database sebagai penyimpanan lokal sehingga data aplikasi dapat dikelola langsung pada perangkat Android tanpa memerlukan koneksi internet untuk operasional utama.
+
+
+
+## 🔄 Development Process
+
+Pengembangan StockMate Sembako dilakukan secara bertahap melalui beberapa proses:
+
+### UTS — UI/UX Design
+
+- Melakukan analisis kebutuhan berdasarkan permasalahan pengelolaan toko sembako.
+- Menentukan fitur dan kebutuhan aplikasi.
+- Merancang antarmuka menggunakan Figma.
+- Membuat prototype dan alur navigasi aplikasi.
+
+### UAS — Android Application Development
+
+- Mengimplementasikan desain UI/UX ke dalam aplikasi Android.
+- Mengembangkan aplikasi menggunakan Kotlin dan Jetpack Compose.
+- Mengintegrasikan Room Database untuk penyimpanan data lokal.
+- Mengimplementasikan fitur manajemen barang, barang masuk, transaksi penjualan, dan laporan.
+- Melakukan pengujian fungsi aplikasi.
+
+### Future Development
+
+- Pengembangan fitur kasir yang lebih lengkap.
+- Pengembangan analisis penjualan.
+- Penerapan metode forecasting untuk membantu perencanaan kebutuhan stok.
+
+## 📚 Project Documentation
+
+Dokumentasi pendukung pengembangan StockMate Sembako:
 
 [**Lihat Laporan UTS StockMate Sembako**](Laporan-Uts.md)
 
-## Teknologi dan Tools Perancangan
+[**Buka Prototype StockMate Sembako**](https://www.figma.com/proto/NZNqmCpf8fAB5ks0IsIICN/UI--UX-StockMate-Sembako?node-id=10-68&t=VTYWiH25QPLUYJjB-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=10%3A68)
 
-- Figma — Perancangan antarmuka dan prototype.
-- GitHub — Penyimpanan repository dan dokumentasi proyek.
-- Android — Platform target aplikasi.
-- SQLite dan Room — Teknologi database lokal yang direncanakan untuk tahap implementasi.
 
-## Pengembangan Selanjutnya
+## 👨‍💻 Developer
 
-Pada tahap UAS, proyek akan dilanjutkan ke implementasi aplikasi Android berdasarkan hasil analisis dan rancangan yang telah dibuat pada tahap UTS.
+**StockMate Sembako**  
+Name         : Kustiawan Harit kusuma
+
+NIM          : 2305101129
+
+Project      : Pemrograman Bergerak  
+
+Program Studi: Teknik Informatika
+
+---
+
+**Developed as an academic mobile application project.**
+
