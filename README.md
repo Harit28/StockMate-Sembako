@@ -72,7 +72,27 @@ Menyediakan rekapitulasi penjualan berdasarkan periode harian dan bulanan.
 
 Berikut merupakan tampilan aplikasi StockMate Sembako yang telah diimplementasikan menggunakan Kotlin dan Jetpack Compose.
 
-<!-- Screenshot implementasi aplikasi akan ditambahkan di sini -->
+### 1. Dashboard
+
+![Dashboard UAS](screenshots-fitur-aplikasi/dashboard-atas.png)
+
+![Dashboard UAS - Menu Utama](screenshots-fitur-aplikasi/dashboard-bawah.png)
+
+### 2. Data Barang
+
+![Data Barang UAS](screenshots-fitur-aplikasi/data-barang.png)
+
+### 3. Barang Masuk
+
+![Barang Masuk UAS](screenshots-fitur-aplikasi/barang-masuk.png)
+
+### 4. Transaksi Penjualan
+
+![Transaksi Penjualan UAS](screenshots-fitur-aplikasi/transaksi-penjualan.png)
+
+### 5. Laporan Penjualan
+
+![Laporan Penjualan UAS](screenshots-fitur-aplikasi/laporan-penjualan.png)
 
 ### UI/UX Design — UTS
 
