@@ -162,9 +162,11 @@ Pengembangan StockMate Sembako dilakukan secara bertahap melalui beberapa proses
 
 Dokumentasi pendukung pengembangan StockMate Sembako:
 
+[**Buka Prototype StockMate Sembako**](https://www.figma.com/proto/NZNqmCpf8fAB5ks0IsIICN/UI--UX-StockMate-Sembako?node-id=10-68&t=VTYWiH25QPLUYJjB-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=10%3A68)
+
 [**Lihat Laporan UTS StockMate Sembako**](Laporan-Uts.md)
 
-[**Buka Prototype StockMate Sembako**](https://www.figma.com/proto/NZNqmCpf8fAB5ks0IsIICN/UI--UX-StockMate-Sembako?node-id=10-68&t=VTYWiH25QPLUYJjB-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=10%3A68)
+[Laporan UAS StockMate Sembako](Laporan-UAS.md)
 
 
 ## 👨‍💻 Developer
